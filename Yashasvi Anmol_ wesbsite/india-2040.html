@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>India 2040</title>
+<meta name="claude:search" content="Foresight case study from a design workshop on Indian society and mobility in 2040: STEEPLED trends, key findings, future consumer, illustrated scenarios and three mobility interventions. Futures research project page.">
+<meta name="description" content="Foresight case study from a design workshop on Indian society and mobility in 2040: STEEPLED trends, key findings, future consumer, illustrated scenarios and three mobility interventions. Futures research project page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=JetBrains+Mono:wght@400;600&display=swap">
+<link rel="stylesheet" href="site.css">
+</head>
+<body data-from="3700" data-to="4300" data-group="work">
+<nav class="nav" aria-label="Main">
+  <div class="navpill">
+    <a class="brand" href="index.html">Yashasvi Anmol</a>
+    <ul>
+      <li><a href="work.html" data-group="work">Work</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="misc.html">Misc</a></li>
+    </ul>
+    <a class="icon-btn li-in" href="https://www.linkedin.com/in/yashasvi-anmol-244730187/" target="_blank" rel="noopener" aria-label="LinkedIn profile" title="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4v11H3v-11Zm6.5 0h3.8v1.5h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1v5.46h-4v-4.84c0-1.16-.02-2.64-1.61-2.64-1.6 0-1.85 1.25-1.85 2.56v4.92h-4v-11Z"/></svg></a>
+    <button class="icon-btn" id="mapBtn" type="button" aria-label="Route map: jump to any page" title="Route map" aria-expanded="false" aria-controls="routeMap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h11M4 18h7"/><circle cx="19" cy="17" r="2.5"/></svg></button>
+    <div class="gauge" id="gauge" title="Altitude as you scroll, from the valley at 1,035 m to Mont Blanc at 4,808 m"></div>
+  </div>
+</nav>
+<main>
+<style>
+.i-hero img{width:100%;border-radius:22px}
+.steep{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.steep div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;display:grid;gap:6px;align-content:start}
+.steep b{font-size:17px}
+.steep span{font-size:14.5px;color:var(--ink2)}
+.journey{display:flex;flex-wrap:wrap;gap:8px;align-items:center;list-style:none;padding:0;margin:0}
+.journey li{padding:10px 16px;border-radius:999px;border:1px solid var(--line);font-weight:600;font-size:15px}
+.journey li:last-child{background:var(--lemon);color:#08182B;border-color:var(--lemon)}
+.journey li+li::before{content:"→";margin-right:10px;color:var(--mute)}
+.car{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-width:thin}
+.car figure{flex:0 0 min(460px,82vw);scroll-snap-align:start;margin:0;display:grid;gap:10px}
+.car img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:16px}
+.car figcaption{font-size:15px;color:var(--ink2)}
+.car figcaption b{color:var(--ink)}
+.car-ctl{display:flex;gap:8px}
+.iv{display:grid;gap:clamp(36px,5vw,64px)}
+.iv article{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center}
+.iv article:nth-child(2) img{order:2}
+.iv img{width:100%;border-radius:20px}
+@media (max-width:820px){.steep{grid-template-columns:repeat(2,minmax(0,1fr))}.iv article{grid-template-columns:minmax(0,1fr)}.iv article:nth-child(2) img{order:0}}
+</style>
+<section class="phero" style="padding-bottom:30px">
+  <div class="wrap stack" style="gap:20px">
+    <p class="depth-tag">Camp VI · 3,700 m · Nival zone · Team project</p>
+    <h1 class="h1">India 2040</h1>
+    <p class="lead">How will Indians live, work and move in 2040, and what should a carmaker build for them? A foresight case study from the IISc × Maruti Suzuki workshop.</p>
+    <div class="meta">
+      <div><span class="label">Team</span><b>Team DHONI: Hardik, Himon, Pranav, Rahul and Yashasvi</b></div>
+      <div><span class="label">Methods</span><b>STEEPLED, impact and uncertainty mapping, scenarios</b></div>
+    </div>
+  </div>
+</section>
+<section class="i-hero"><div class="wrap"><img src="img/i2040-bridge.webp" alt="Illustration: an elderly man in a village looks out through VR goggles, a bridge between two worlds" width="1100" height="614"></div></section>
+
+<section class="band">
+  <div class="wrap stack" style="gap:28px">
+    <div class="grid2">
+      <h2 class="h2">Eight lenses on one society</h2>
+      <p class="body">A car for 2040 won’t be an isolated machine. It will live inside a regulated, culturally shifting system, so we scanned the trends through the STEEPLED framework and mapped each by impact and uncertainty.</p>
+    </div>
+    <div class="steep">
+      <div><b>Social</b><span>Towns and cities hold 40% of people; ownership shifts to access and services.</span></div>
+      <div><b>Technological</b><span>AI becomes national infrastructure; EVs reach about 20% of car sales by 2030.</span></div>
+      <div><b>Economic</b><span>Consumer spending grows from $2.4T in 2024 to a projected $4.3T by 2030.</span></div>
+      <div><b>Environmental</b><span>Summers near survivability limits; clean-air mandates in big cities.</span></div>
+      <div><b>Political</b><span>Governance over ideology; young people’s demand for jobs is the main pressure.</span></div>
+      <div><b>Legal</b><span>Tougher CAFE-III fuel-efficiency rules push carmakers toward hybrids and EVs.</span></div>
+      <div><b>Ethical</b><span>Data law with no rules on algorithmic bias; an ageing rural population.</span></div>
+      <div><b>Demographic</b><span>270 million more city dwellers, and a median age of 35.5 by 2040.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap stack" style="gap:36px">
+    <h2 class="h2">What we found</h2>
+    <div class="stats">
+      <div class="stat"><b>$4.3T</b><span>Projected consumer spending by 2030, nearly double 2024</span></div>
+      <div class="stat"><b>93%</b><span>Of urban consumer-class growth to 2040 happens outside the five biggest cities</span></div>
+      <div class="stat"><b>35.5</b><span>Median age in 2040, up from 29.8 in 2025</span></div>
+      <div class="stat"><b>47%</b><span>Of 25 to 34 year olds with a college degree by 2040</span></div>
+    </div>
+    <div class="grid2">
+      <div class="stack" style="gap:16px">
+        <p class="h3">The post-utility consumer</p>
+        <p class="body">As incomes rise, buyers climb past the basics:</p>
+        <ul class="journey"><li>Need</li><li>Convenience</li><li>Quality</li><li>Experience</li><li>Personalisation</li></ul>
+      </div>
+      <div class="stack" style="gap:16px">
+        <p class="h3">The duality of friction</p>
+        <p class="body">With AI running everyday systems, people will want fully automated, frictionless travel for daily chores, and will pay a premium for manual, tactile, sensory driving in their free time.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap stack" style="gap:20px">
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap">
+      <h2 class="h2">Ten scenes from 2040</h2>
+      <div class="car-ctl"><button class="btn" type="button" id="cPrev" aria-label="Previous scene">←</button><button class="btn" type="button" id="cNext" aria-label="Next scene">→</button></div>
+    </div>
+    <div class="car" id="car" tabindex="0" aria-label="Scenario illustrations"></div>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap stack" style="gap:28px">
+    <h2 class="h2">Three interventions</h2>
+    <div class="iv">
+      <article><img src="img/i2040-weekday.webp" alt="Illustration: a commuter working in an autonomous car on a weekday" loading="lazy" width="1100" height="614"><div class="stack"><p class="depth-tag">Weekdays</p><p class="h2">The weekday utility</p><p class="body">Frictionless, automated travel for the daily commute and chores, so the hours in the car go back to the person.</p></div></article>
+      <article><img src="img/i2040-weekend.webp" alt="Illustration: a family in a lounge-like autonomous car on a weekend trip" loading="lazy" width="1100" height="614"><div class="stack"><p class="depth-tag">Weekends</p><p class="h2">A sanctuary for the weekend outing</p><p class="body">Luxury as an occasional experience, reached through subscriptions and short rentals instead of ownership.</p></div></article>
+      <article><img src="img/i2040-analogue.webp" alt="Illustration: a classic manual car cockpit with a gear stick and analogue dials" loading="lazy" width="1100" height="619"><div class="stack"><p class="depth-tag">Leisure</p><p class="h2">Analogue luxury</p><p class="body">The friction people will pay for: a manual, tactile, sensory drive, kept for pleasure in an automated world.</p></div></article>
+    </div>
+  </div>
+</section>
+<script>
+{
+  const scenes = [['commute', 'The autonomous commute', 'A 35-year-old gig worker'], ['heat', 'Paradox', 'A child watches delivery bots in the midday heat from an air-conditioned room'], ['classroom', 'A weightless digital classroom', ''], ['engineer', 'An engineer', 'Developing products for the masses'], ['agri', 'Autonomous agriculture', ''], ['toys', 'Paradox', 'A kid plays with physical car toys instead of video games'], ['grandparents', 'Paradox', 'Rural children raised by their grandparents'], ['bridge', 'A bridge between two worlds', ''], ['drones', 'A farmer’s fleet', 'Crop-monitoring drones run from the veranda of a stilt house'], ['artisan', 'Semi-autonomous artisan hub', '']];
+  const car = document.getElementById('car');
+  car.innerHTML = scenes.map(([k, t, d]) => `<figure><img src="img/i2040-${k}.webp" alt="${t}${d ? ': ' + d : ''}" loading="lazy" width="1100" height="614"><figcaption><b>${t}</b>${d ? '. ' + d : ''}</figcaption></figure>`).join('');
+  const go = dir => { const w = car.firstElementChild.getBoundingClientRect().width + 16; car.scrollBy({ left: dir * w, behavior: 'smooth' }) };
+  document.getElementById('cPrev').addEventListener('click', () => go(-1));
+  document.getElementById('cNext').addEventListener('click', () => go(1));
+  car.addEventListener('keydown', e => { if (e.key === 'ArrowRight') { e.preventDefault(); go(1) } if (e.key === 'ArrowLeft') { e.preventDefault(); go(-1) } });
+}
+</script>
+<section class="band" style="padding-top:0">
+  <div class="wrap next">
+    <a href="misc.html"><span class="label">Keep climbing · 4,300 m</span><span class="h2">Misc &#8595;</span></a>
+    <a class="btn" href="work.html">All work</a>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap"><span>&#169; 2026 Yashasvi Anmol &#183; M.Des, Indian Institute of Science, Bengaluru</span><span>yashasvi.anmol@gmail.com &#183; <a href="https://www.linkedin.com/in/yashasvi-anmol-244730187/" target="_blank" rel="noopener">LinkedIn</a></span></div>
+</footer>
+<script src="site.js"></script>
+</body>
+</html>
